@@ -2,4 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="navy">#173B4F</color>
+    <color name="terracotta">#C45D3A</color>
+    <color name="sand">#F7F3EB</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="ink_muted">#64747A</color>
+    <color name="border">#E3DED3</color>
+    <color name="sea">#DCEBE8</color>
 </resources>
