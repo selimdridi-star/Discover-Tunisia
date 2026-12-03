@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/destinationsRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/sand"
@@ -11,10 +12,19 @@
         android:orientation="vertical"
         android:padding="20dp">
 
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:backgroundTint="#E4F0E9"
+            android:text="@string/back"
+            android:textAllCaps="false"
+            android:textColor="@color/teal" />
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Explore Tunisia"
+            android:text="@string/destinations_heading"
             android:textColor="@color/navy"
             android:textSize="28sp"
             android:textStyle="bold" />
@@ -23,7 +33,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:text="Search by name, governorate or experience."
+            android:text="@string/destinations_subtitle"
             android:textColor="@color/ink_muted"
             android:textSize="14sp" />
 
@@ -33,22 +43,48 @@
             android:layout_height="52dp"
             android:layout_marginTop="16dp"
             android:background="@drawable/input_background"
-            android:hint="Search a destination"
+            android:hint="@string/search_a_destination"
             android:inputType="textCapSentences"
             android:paddingHorizontal="14dp"
             android:singleLine="true" />
 
-        <Spinner
-            android:id="@+id/spGovernorate"
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="52dp"
-            android:layout_marginTop="10dp" />
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
 
-        <Spinner
-            android:id="@+id/spCategory"
+            <Spinner
+                android:id="@+id/spGovernorate"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/input_background"
+                android:paddingStart="8dp"
+                android:paddingEnd="4dp" />
+
+            <Spinner
+                android:id="@+id/spCategory"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/input_background"
+                android:paddingStart="8dp"
+                android:paddingEnd="4dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtDestinationCount"
             android:layout_width="match_parent"
-            android:layout_height="52dp"
-            android:layout_marginTop="4dp" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"
+            android:text="@string/destination_count_zero"
+            android:textColor="@color/navy"
+            android:textSize="16sp"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/txtNoResults"
@@ -58,7 +94,7 @@
             android:background="@drawable/card_background"
             android:gravity="center"
             android:padding="18dp"
-            android:text="No places match these filters. Try another search."
+            android:text="@string/no_destination_results"
             android:textColor="@color/ink_muted"
             android:visibility="gone" />
 

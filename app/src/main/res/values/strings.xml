@@ -1,3 +1,27 @@
 <resources>
-    <string name="app_name">Discover-Tunisia</string>
+    <string name="app_name">Discover Tunisia</string>
+    <string name="home_eyebrow">A WARM WELCOME TO TUNISIA</string>
+    <string name="home_title">Discover Tunisia</string>
+    <string name="home_subtitle">Find places, culture, and experiences across Tunisia.</string>
+    <string name="home_categories">COAST  •  CULTURE  •  SAHARA</string>
+    <string name="home_illustration_description">Illustration of a sunlit Tunisian medina</string>
+    <string name="home_footer">Find your next story, one destination at a time.</string>
+    <string name="explore_destinations">Explore destinations</string>
+    <string name="destinations_heading">Places worth the journey</string>
+    <string name="destinations_subtitle">Find your next stop by name, place, or experience.</string>
+    <string name="destination_count_zero">No destinations</string>
+    <string name="destination_count">%1$d destinations</string>
+    <string name="destination_card_description">%1$s, %2$s. Open destination details.</string>
+    <string name="destination_details_title">About this place</string>
+    <string name="destination_location_category">%1$s · %2$s</string>
+    <string name="open_in_maps">Open in Maps</string>
+    <string name="official_guide">Official travel guide</string>
+    <string name="destination_not_found">This destination could not be found.</string>
+    <string name="no_app_to_open_link">No app is available to open this link.</string>
+    <string name="search_a_destination">Search a destination</string>
+    <string name="search_destination_hint">Search by name, governorate or experience.</string>
+    <string name="all_governorates">All Governorates</string>
+    <string name="all_categories">All Categories</string>
+    <string name="no_destination_results">No places match these filters. Try another search.</string>
+    <string name="back">← Back</string>
 </resources>
